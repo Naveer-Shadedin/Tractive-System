@@ -4366,7 +4366,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10n"
 			(at 69.85 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4758,7 +4758,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "10u"
 			(at 124.46 122.3009 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5328,7 +5328,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "0.1u"
 			(at 78.74 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5986,7 +5986,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_Polarized"
+		(property "Value" "47u"
 			(at 104.648 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6310,7 +6310,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C"
+		(property "Value" "10n"
 			(at 90.17 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
