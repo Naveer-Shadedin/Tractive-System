@@ -1,0 +1,252 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a2cbf24f-f4bd-41be-9922-e475122e0798")
+	(paper "A4")
+	(title_block
+		(title "PCB 2 Schematic")
+		(date "2026-11-02")
+		(rev "1.0")
+		(company "UTD Formula")
+		(comment 1 "Sheet 1: Functional Sections Overview")
+		(comment 2 "Designed by Shadedin Chowdhury")
+	)
+	(lib_symbols)
+	(sheet
+		(at 115.57 22.86)
+		(size 85.09 55.88)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "16e9267c-2d59-4249-b124-1c6b4342eab0")
+		(property "Sheetname" "Input"
+			(at 115.57 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Input.kicad_sch"
+			(at 115.57 79.3246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Dallas PCB 2"
+				(path "/a2cbf24f-f4bd-41be-9922-e475122e0798"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 123.19 102.87)
+		(size 73.66 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3af6c4ae-4ee4-4020-a03b-8c12e935fc2e")
+		(property "Sheetname" "LED Drivers"
+			(at 123.19 102.1584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Led.kicad_sch"
+			(at 123.19 163.1446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Dallas PCB 2"
+				(path "/a2cbf24f-f4bd-41be-9922-e475122e0798"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 102.87)
+		(size 90.17 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4521ca19-7140-461d-90a5-794e86d58661")
+		(property "Sheetname" "MCU"
+			(at 19.05 102.1584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 19.05 172.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Dallas PCB 2"
+				(path "/a2cbf24f-f4bd-41be-9922-e475122e0798"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 58.42)
+		(size 73.66 77.47)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "86ef697d-781f-4962-98e1-327bd8b6e4a9")
+		(property "Sheetname" "CAN"
+			(at 208.28 57.7084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can.kicad_sch"
+			(at 208.28 136.4746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Dallas PCB 2"
+				(path "/a2cbf24f-f4bd-41be-9922-e475122e0798"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 17.78 22.86)
+		(size 72.39 53.34)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a72e272c-2f7b-410c-b53e-be8f6c37e4ac")
+		(property "Sheetname" "Power"
+			(at 17.78 22.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 17.78 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Dallas PCB 2"
+				(path "/a2cbf24f-f4bd-41be-9922-e475122e0798"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
